@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263238;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .profile {
+            text-align: center;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 12px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        .project {
+            margin-top: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .project h3 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+
+        .project ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        .project li {
+            margin-bottom: 7px;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Aspiring Cloud and DevOps Intern</p>
+    </header>
+
+    <main class="container">
+
+        <div class="profile">
+            <img src="profile.jpeg" alt="My Profile Photo">
+
+            <h2>Jaspreet Singh</h2>
+
+            <p>
+                I am an aspiring Cloud and DevOps Intern
+                passionate about AWS, automation and cloud technologies.
+            </p>
+        </div>
+
+        <section>
+            <h2>About Me</h2>
+            <p>
+                I am a B.Tech graduate interested in Cloud Computing
+                and DevOps. I enjoy learning new technologies and
+                building practical projects.
+            </p>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+
+            <div class="skills">
+                <span>AWS</span>
+                <span>Linux</span>
+                <span>Git & GitHub</span>
+                <span>Docker</span>
+                <span>Jenkins</span>
+                <span>Terraform</span>
+                <span>GitHub Actions</span>
+                <span>Bash</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="project">
+                <h3>AWS EC2 Nginx Website Deployment with GitHub Actions</h3>
+
+                <ul>
+                    <li>Deployed a static website on an AWS EC2 instance using Nginx.</li>
+                    <li>Created a GitHub Actions workflow triggered by pushes to the main branch.</li>
+                    <li>Practised SSH-based deployment using GitHub Secrets to securely connect to EC2.</li>
+                    <li>Used Git and GitHub for source control and deployment workflow management.</li>
+                </ul>
+
+                <p>
+                    <strong>GitHub:</strong>
+                    <a href="https://github.com/Jassi237/aws-ec2-nginx-website" target="_blank"
+                        rel="noopener noreferrer">
+                        View Repository
+                    </a>
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Terraform AWS Webserver Deployment</h3>
+
+                <ul>
+                    <li>Provisioned AWS infrastructure using Terraform, including a custom VPC, public subnet, Internet
+                        Gateway and route table.</li>
+                    <li>Configured Security Groups and launched an Ubuntu 22.04 EC2 instance.</li>
+                    <li>Automated Nginx installation and configuration using a Bash startup script (EC2 user data).</li>
+                    <li>Tested the deployed website through the EC2 public IP address and managed the infrastructure
+                        lifecycle using Terraform.</li>
+                    <li>Implemented Terraform variables and outputs to manage instance configuration and retrieve public
+                        IP and DNS.</li>
+                </ul>
+
+                <p>
+                    <strong>GitHub:</strong>
+                    <a href="https://github.com/Jassi237/terraform-aws-webserver" target="_blank"
+                        rel="noopener noreferrer">
+                        View Repository
+                    </a>
+                </p>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+</body>
+
+</html>
